@@ -1,0 +1,230 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root_layout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/_5sdp"
+    android:orientation="vertical"
+    android:background="@drawable/widget_card_background"
+    android:gravity="center">
+
+    <LinearLayout
+        android:id="@+id/cardContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_5sdp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivWidget"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/hear"
+            android:scaleType="fitCenter"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/heart" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="@dimen/_6sdp">
+
+            <TextView
+                android:id="@+id/tvH1PulseMeasure"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rubik_semibold"
+                android:text="@string/pulse_measure"
+                android:layout_marginTop="@dimen/_6sdp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_15ssp" />
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rubik"
+                android:text="@string/dont_forgot_to_check_it_for_your_health_and_wellness"
+                android:textColor="@color/gray"
+                android:lineSpacingMultiplier="1.2"
+                android:textSize="@dimen/_12ssp" />
+
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/lytStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <FrameLayout
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/ivStressRing"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/stress_percentage"
+                    android:contentDescription="@string/stress_ring" />
+
+                <TextView
+                    android:id="@+id/tvStressValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/_56"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/stress"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/black"
+                android:layout_marginTop="@dimen/_3sdp"/>
+        </LinearLayout>
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center">-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/ivStressRing"-->
+<!--                android:layout_width="48dp"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:scaleType="centerCrop"/>-->
+
+
+<!--            <TextView android:id="@+id/tvStressValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="@dimen/_18ssp" android:text="56%"/> <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Stress"/> </LinearLayout>-->
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <FrameLayout
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:gravity="center">
+            <ImageView
+                android:id="@+id/ivTensionRing"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/tension_percentage"
+                android:contentDescription="@string/tension_ring"
+               />
+            <TextView
+                android:id="@+id/tvTensionValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:text="@string/_96"/>
+            </FrameLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12ssp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:textColor="@color/black"
+                android:text="@string/tension"/>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <FrameLayout
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:gravity="center">
+            <ImageView
+                android:id="@+id/ivEnergyRing"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/energy_percentage"
+                android:contentDescription="@string/energy_ring"
+            />
+            <TextView
+                android:id="@+id/tvEnergyValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/black"
+                android:text="@string/_96"/>
+
+            </FrameLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12ssp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:textColor="@color/black"
+                android:text="@string/energy"/>
+        </LinearLayout>
+
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tvLastRecord"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:fontFamily="@font/rubik"
+        android:text="@string/last_record"
+        android:gravity="center"
+        android:padding="@dimen/_3sdp"
+        android:textColor="@color/gray"
+        android:textSize="@dimen/_14ssp" />
+
+    <Button
+        android:id="@+id/btnAddRecord"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/measure_now"
+        app:backgroundTint="@null"
+        android:textAllCaps="false"
+        android:text="@string/measure_pulse_now"
+        android:textColor="@color/btn_text_color"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginVertical="@dimen/_3sdp"
+        android:textSize="@dimen/_13ssp"
+        android:textStyle="bold"
+        android:fontFamily="@font/rubik" />
+</LinearLayout>

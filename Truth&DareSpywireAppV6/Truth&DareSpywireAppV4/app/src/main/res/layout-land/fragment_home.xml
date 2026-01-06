@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/homebackground"
+    tools:context=".ui.fragments.HomeFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <TextView
+            android:id="@+id/tvTruthDare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/rubik_medium"
+            android:includeFontPadding="false"
+            android:text="@string/truth_amp_dare"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_31sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/truth_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_70sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/truth_icon"
+            android:scaleType="fitCenter"
+            android:src="@drawable/truth_emoji"
+            app:layout_constraintBottom_toBottomOf="@+id/tvTruthDare"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvTruthDare" />
+
+        <TextView
+            android:id="@+id/tvplaywithfriends"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_3sdp"
+            android:fontFamily="@font/rubik"
+            android:text="@string/play_with_friends"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_17ssp"
+            app:layout_constraintStart_toStartOf="@+id/tvTruthDare"
+            app:layout_constraintTop_toBottomOf="@id/tvTruthDare" />
+
+        <ImageView
+            android:id="@+id/ivmusic"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_27sdp"
+            app:layout_constraintHorizontal_bias="0.68"
+            android:background="@drawable/button_block"
+            android:clickable="true"
+            android:contentDescription="@string/musicicon"
+            android:focusable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/musicicon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tvplaywithfriends"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivshare"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:background="@drawable/button_block"
+            android:contentDescription="@string/shareicon"
+            android:scaleType="centerInside"
+            android:src="@drawable/shareicon"
+            app:layout_constraintStart_toEndOf="@+id/ivmusic"
+            app:layout_constraintTop_toTopOf="@+id/ivmusic" />
+
+        <ImageView
+            android:id="@+id/ivsetting"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:background="@drawable/button_block"
+            android:contentDescription="@string/setting_icon"
+            android:scaleType="centerInside"
+            android:src="@drawable/settingicon"
+            app:layout_constraintStart_toEndOf="@+id/ivshare"
+            app:layout_constraintTop_toTopOf="@+id/ivshare" />
+
+        <ImageView
+            android:id="@+id/dare_icon"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_70sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/truth_icon"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dare_emoji"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/truth_icon" />
+
+
+        <!-- Left Card - Your Questions -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/questionLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:background="@drawable/button_block"
+            app:layout_constraintWidth_percent="0.43"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="@dimen/_12sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ivmusic">
+
+            <ImageView
+                android:id="@+id/ivplay_friend"
+                android:layout_width="@dimen/_50sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:contentDescription="@string/fire_img"
+                android:scaleType="fitCenter"
+                android:src="@drawable/fire1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/title_questions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:fontFamily="@font/rubik_medium"
+                android:text="@string/your_questions"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_16ssp"
+                app:layout_constraintEnd_toStartOf="@+id/yellowIcon"
+                app:layout_constraintHorizontal_bias="0"
+                app:layout_constraintStart_toEndOf="@id/ivplay_friend"
+                app:layout_constraintTop_toTopOf="@id/ivplay_friend" />
+
+            <TextView
+                android:id="@+id/description_of_questions"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:alpha="0.5"
+                android:fontFamily="@font/rubik"
+                android:text="@string/add_your_own_questions_to_the_game"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10ssp"
+                app:layout_constraintEnd_toStartOf="@id/yellowIcon"
+                app:layout_constraintStart_toStartOf="@id/title_questions"
+                app:layout_constraintTop_toBottomOf="@id/title_questions" />
+
+            <ImageView
+                android:id="@+id/yellowIcon"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/rec_yellow"
+                android:clickable="true"
+                android:contentDescription="@string/yellow_icon"
+                android:focusable="true"
+                android:padding="@dimen/_6sdp"
+                android:scaleType="centerInside"
+                android:src="@drawable/flow_icon"
+                app:layout_constraintBottom_toBottomOf="@id/description_of_questions"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/title_questions" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Classic Icon - Floating Above Card -->
+        <ImageView
+            android:id="@+id/ivclassic"
+            android:layout_width="@dimen/_80sdp"
+            android:layout_height="@dimen/_80sdp"
+            android:layout_marginTop="-20dp"
+            android:contentDescription="@string/classic"
+            android:elevation="@dimen/_4sdp"
+            android:src="@drawable/classic_img"
+            app:layout_constraintEnd_toEndOf="@+id/classic_layout"
+            app:layout_constraintStart_toStartOf="@+id/classic_layout"
+            app:layout_constraintTop_toTopOf="@+id/classic_layout" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/classic_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_11sdp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:background="@drawable/left_background"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintWidth_percent="0.25"
+            android:minHeight="@dimen/_180sdp"
+            android:padding="@dimen/_3sdp"
+            app:layout_constraintStart_toEndOf="@+id/questionLayout"
+            app:layout_constraintTop_toBottomOf="@+id/questionLayout">
+
+            <ImageView
+                android:id="@+id/ivshadow"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_60sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:contentDescription="@string/shadow"
+                android:paddingVertical="@dimen/_5sdp"
+                android:src="@drawable/shadow"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.49" />
+
+            <TextView
+                android:id="@+id/titleClassic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:fontFamily="@font/rubik_medium"
+                android:text="@string/classic_game"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_16ssp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ivshadow" />
+
+            <TextView
+                android:id="@+id/classic_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:alpha="0.5"
+                android:fontFamily="@font/rubik"
+                android:paddingHorizontal="@dimen/_6sdp"
+                android:text="@string/casual_card_to_get_the_game_started"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/titleClassic" />
+
+            <ImageView
+                android:id="@+id/pinkicon"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginBottom="@dimen/_14sdp"
+                android:background="@drawable/rec_pink"
+                android:clickable="true"
+                android:contentDescription="@string/pink_icon"
+                android:focusable="true"
+                android:padding="@dimen/_6sdp"
+                android:scaleType="centerInside"
+                android:src="@drawable/flow_icon"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/classic_description"
+                app:layout_constraintWidth_percent="0.15" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Play with Friend Icon - Floating Above Card -->
+        <ImageView
+            android:id="@+id/ivVictimPlayer"
+            android:layout_width="@dimen/_75sdp"
+            android:layout_height="@dimen/_75sdp"
+            android:layout_marginTop="-25dp"
+            android:layout_marginBottom="@dimen/_130sdp"
+            android:contentDescription="@string/play_with_friends"
+            android:elevation="@dimen/_4sdp"
+            android:src="@drawable/victim_player"
+            app:layout_constraintEnd_toEndOf="@+id/victimLayout"
+            app:layout_constraintStart_toStartOf="@+id/victimLayout"
+            app:layout_constraintTop_toTopOf="@+id/victimLayout" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/victimLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/right_background"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="@dimen/_180sdp"
+            app:layout_constraintWidth_percent="0.25"
+            android:padding="@dimen/_3sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/classic_layout"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/classic_layout"
+            app:layout_constraintTop_toTopOf="@+id/classic_layout"
+            app:layout_constraintVertical_bias="0">
+
+            <ImageView
+                android:id="@+id/ivshadow1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_60sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:contentDescription="@string/shadow"
+                android:paddingVertical="@dimen/_5sdp"
+                android:src="@drawable/shadow"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.506"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.49" />
+
+            <TextView
+                android:id="@+id/titlePlayWithFriend"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_9sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:fontFamily="@font/rubik_medium"
+                android:text="@string/today_s_victim"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_16ssp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ivshadow1" />
+
+            <TextView
+                android:id="@+id/play_with_friend_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:alpha="0.5"
+                android:fontFamily="@font/rubik"
+                android:paddingHorizontal="@dimen/_1sdp"
+                android:text="@string/spin_the_fate_who_s_up_for_it_landscape"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/titlePlayWithFriend" />
+
+            <ImageView
+                android:id="@+id/blueIcon"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginBottom="@dimen/_14sdp"
+                android:background="@drawable/rec_blue"
+                android:clickable="true"
+                android:contentDescription="@string/blue_icon"
+                android:focusable="true"
+                android:padding="@dimen/_6sdp"
+                android:scaleType="centerInside"
+                android:src="@drawable/flow_icon"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/play_with_friend_description"
+                app:layout_constraintWidth_percent="0.15" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <TextView
+            android:id="@+id/instructions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_6sdp"
+            android:fontFamily="@font/rubik"
+            android:padding="@dimen/_6sdp"
+            android:text="@string/instructions"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_20ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/questionLayout" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/ivQuestion"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:elevation="@dimen/_4sdp"
+            app:layout_constraintBottom_toTopOf="@+id/instructions_layout"
+            app:layout_constraintEnd_toEndOf="@id/instructions_layout"
+            app:layout_constraintHeight_percent="0.2"
+            app:layout_constraintTop_toTopOf="@id/instructions_layout"
+            app:layout_constraintWidth_percent="0.15"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/question_mark_anim" />
+
+
+
+        <!-- How to Play Card -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/instructions_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginEnd="@dimen/_14sdp"
+            app:layout_constraintWidth_percent="0.43"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:background="@drawable/bg_howtoplay"
+            android:padding="@dimen/_10sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/instructions">
+
+
+            <TextView
+                android:id="@+id/tvHowToPlay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/rubik"
+                android:includeFontPadding="false"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:text="@string/how_to_play"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_16sdp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvEasyTutorial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:text="@string/easy_tutorial"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvHowToPlay" />
+
+            <!--Content START-->
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:alpha="0.7"
+                android:fontFamily="@font/rubik"
+                android:gravity="start"
+                android:lineSpacingMultiplier="1.1"
+                android:padding="@dimen/_3sdp"
+                android:text="@string/spin_choose_confess_or_dare_add_players_pick_your_mode_and_let_the_fun_begin_every_round_brings_laughter_surprises_and_bold_moments"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_9sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvEasyTutorial" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSeeMore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_30sdp"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:background="@drawable/gradient_blue_purple_button"
+                android:fontFamily="@font/rubik"
+                android:text="See More"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15ssp"
+                app:backgroundTint="@null"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvDescription" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

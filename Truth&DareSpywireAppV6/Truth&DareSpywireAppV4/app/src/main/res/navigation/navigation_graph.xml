@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_addPlayersFragment2"
+            app:destination="@id/addPlayersFragment2" />
+        <action
+            android:id="@+id/action_homeFragment_to_addCustomQuestionsFragment"
+            app:destination="@id/addCustomQuestionsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_howToPlayFragment"
+            app:destination="@id/howToPlayFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_addFirstPlayer"
+            app:destination="@id/addFirstPlayer" />
+        <action
+            android:id="@+id/action_homeFragment_to_settingFragment2"
+            app:destination="@id/settingFragment2" />
+        <action
+            android:id="@+id/action_homeFragment_to_addVictimPlayersFragment"
+            app:destination="@id/addVictimPlayersFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addPlayersFragment2"
+        android:name="com.truthdare.spinthebottle.ui.fragments.AddPlayersFragment"
+        android:label="fragment_add_players2"
+        tools:layout="@layout/fragment_add_players2">
+        <action
+            android:id="@+id/action_addPlayersFragment2_to_categoryFragment"
+            app:destination="@id/categoryFragment" />
+        <action
+            android:id="@+id/action_addPlayersFragment2_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.CategoryFragment"
+        android:label="fragment_category"
+        tools:layout="@layout/fragment_category">
+        <action
+            android:id="@+id/action_categoryFragment_to_spinWheelFragment"
+            app:destination="@id/spinWheelFragment" />
+        <action
+            android:id="@+id/action_categoryFragment_to_addPlayersFragment2"
+            app:destination="@id/addPlayersFragment2" />
+    </fragment>
+    <fragment
+        android:id="@+id/spinWheelFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.SpinWheelFragment"
+        android:label="fragment_spin_wheel"
+        tools:layout="@layout/fragment_spin_wheel">
+        <action
+            android:id="@+id/action_spinWheelFragment_to_selectionFragment"
+            app:destination="@id/selectionFragment" />
+        <action
+            android:id="@+id/action_spinWheelFragment_to_categoryFragment"
+            app:destination="@id/categoryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/selectionFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.SelectionFragment"
+        android:label="fragment_selection"
+        tools:layout="@layout/fragment_selection">
+        <action
+            android:id="@+id/action_selectionFragment_to_spinWheelFragment"
+            app:destination="@id/spinWheelFragment" />
+        <action
+            android:id="@+id/action_selectionFragment_to_addCustomQuestionsFragment"
+            app:destination="@id/addCustomQuestionsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addCustomQuestionsFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.AddCustomQuestionsFragment"
+        android:label="fragment_add_custom_questions"
+        tools:layout="@layout/fragment_add_custom_questions">
+        <action
+            android:id="@+id/action_addCustomQuestionsFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/howToPlayFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.HowToPlayFragment"
+        android:label="fragment_how_to_play"
+        tools:layout="@layout/fragment_how_to_play">
+        <action
+            android:id="@+id/action_howToPlayFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addFirstPlayer"
+        android:name="com.truthdare.spinthebottle.ui.fragments.AddFirstPlayerFragment"
+        android:label="fragment_add_first_player"
+        tools:layout="@layout/fragment_add_first_player">
+        <action
+            android:id="@+id/action_addFirstPlayer_to_addPlayersFragment2"
+            app:destination="@id/addPlayersFragment2" />
+        <action
+            android:id="@+id/action_addFirstPlayer_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/settingFragment2"
+        android:name="com.truthdare.spinthebottle.ui.fragments.SettingFragment"
+        android:label="fragment_setting2"
+        tools:layout="@layout/fragment_setting2">
+        <action
+            android:id="@+id/action_settingFragment2_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addVictimPlayersFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.AddVictimPlayersFragment"
+        android:label="fragment_add_victim_players"
+        tools:layout="@layout/fragment_add_victim_players" >
+        <action
+            android:id="@+id/action_addVictimPlayersFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_addVictimPlayersFragment_to_spinVictimFragment"
+            app:destination="@id/spinVictimFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/spinVictimFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.SpinVictimFragment"
+        android:label="fragment_spin_victim"
+        tools:layout="@layout/fragment_spin_victim" >
+        <action
+            android:id="@+id/action_spinVictimFragment_to_addVictimPlayersFragment"
+            app:destination="@id/addVictimPlayersFragment" />
+        <action
+            android:id="@+id/action_spinVictimFragment_to_showVictimWinnerFragment"
+            app:destination="@id/showVictimWinnerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/showVictimWinnerFragment"
+        android:name="com.truthdare.spinthebottle.ui.fragments.ShowVictimWinnerFragment"
+        android:label="fragment_show_victim_winner"
+        tools:layout="@layout/fragment_show_victim_winner" >
+        <action
+            android:id="@+id/action_showVictimWinnerFragment_to_spinVictimFragment"
+            app:destination="@id/spinVictimFragment" />
+    </fragment>
+</navigation>

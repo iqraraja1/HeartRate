@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68956354881",
+    "project_id": "truth-or-dare-c57a1",
+    "storage_bucket": "truth-or-dare-c57a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68956354881:android:3f84c2181d4a99d34f89c0",
+        "android_client_info": {
+          "package_name": "com.truthdare.spinthebottle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC80WKsmIBSOnMRbuttZ2Tm9UXNuxxZfEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

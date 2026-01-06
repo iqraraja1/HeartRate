@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/homebackground"
+    tools:context=".ui.fragments.SpinWheelFragment">
+
+    <!-- Background Animation -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/bgAnim"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:alpha="0.3"
+        android:scaleX="1.9"
+        android:scaleY="1.9"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.5"
+        app:lottie_autoPlay="true"
+        app:lottie_imageAssetsFolder="background_spin_images"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/spin_wheel_bg"
+        app:lottie_speed="0.8" />
+
+    <!-- Header: Back, Title, Score -->
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="48dp"
+        android:layout_height="41dp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white" />
+
+    <TextView
+        android:id="@+id/tvSpinWheel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:text="@string/spin_wheel"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_20ssp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/btnBack" />
+
+    <ImageView
+        android:id="@+id/btnScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:contentDescription="@string/back"
+        android:padding="@dimen/_5sdp"
+        android:src="@drawable/score_board_icon"
+        app:layout_constraintBottom_toBottomOf="@+id/tvSpinWheel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvSpinWheel"
+        app:tint="@color/white" />
+
+    <!-- Decorative Emojis -->
+    <ImageView
+        android:id="@+id/ivtruth"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_35sdp"
+        android:layout_marginEnd="-10dp"
+        android:contentDescription="@string/truth_icon"
+        android:rotation="315"
+        android:scaleType="centerInside"
+        android:src="@drawable/truth_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivdare"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="-15dp"
+        android:contentDescription="@string/dare"
+        android:rotation="23"
+        android:scaleType="centerInside"
+        android:src="@drawable/dare_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivtruth" />
+
+    <!-- LEFT SIDE: Wheel -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/leftContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_4sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/rightContainer"
+        app:layout_constraintTop_toBottomOf="@id/tvSpinWheel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintWidth_percent="0.5">
+
+        <!-- Wheel Container -->
+        <FrameLayout
+            android:id="@+id/wheelContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintHeight_percent="0.76"
+            android:layout_marginVertical="@dimen/_8sdp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/btnspinWheel">
+
+            <com.truthdare.spinthebottle.ui.WheelView
+                android:id="@+id/wheelView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_4sdp"
+                android:layout_gravity="center"
+                android:clickable="false"
+                android:elevation="1dp"
+                android:focusable="false" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clickable="false"
+                android:contentDescription="@string/wheel"
+                android:focusable="false"
+                android:src="@drawable/ic_td_spinwheel_bg" />
+
+            <FrameLayout
+                android:id="@+id/lightsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_2sdp"
+                android:clipChildren="false"
+                android:clipToPadding="false" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_12sdp"
+                android:clickable="false"
+                android:contentDescription="@string/wheel"
+                android:elevation="2dp"
+                android:focusable="false"
+                android:src="@drawable/ic_td_wheel_shadow" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_17sdp"
+                android:clickable="false"
+                android:contentDescription="@string/wheel"
+                android:elevation="3dp"
+                android:focusable="false"
+                android:src="@drawable/white_circle" />
+
+            <ImageView
+                android:id="@+id/imgBottle"
+                android:layout_width="@dimen/_90sdp"
+                android:layout_height="@dimen/_100sdp"
+                android:layout_gravity="center"
+                android:clickable="false"
+                android:contentDescription="@string/bottle"
+                android:elevation="25dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:src="@drawable/bottle_spin_wheel" />
+
+        </FrameLayout>
+
+        <!-- Spin Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnspinWheel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spin_wheel_button"
+            android:fontFamily="@font/rubik_medium"
+            android:text="@string/spin"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14sdp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            app:backgroundTint="@null"
+            app:cornerRadius="@dimen/_25sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/wheelContainer"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- RIGHT SIDE: Buttons and Categories -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rightContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_4sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        app:layout_constraintStart_toEndOf="@id/leftContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSpinWheel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintWidth_percent="0.5">
+
+        <TextView
+            android:id="@+id/txtAddPlayers"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:background="@drawable/button_gradient"
+            android:fontFamily="@font/rubik"
+            android:paddingVertical="0dp"
+            android:minHeight="@dimen/_35sdp"
+
+            android:text="@string/add_player"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10ssp"
+            android:textStyle="bold"
+            android:drawablePadding="@dimen/_8sdp"
+
+            android:paddingStart="@dimen/_16sdp"
+            android:paddingEnd="@dimen/_16sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_10sdp"
+
+            android:gravity="center_vertical|center"
+
+            app:drawableStartCompat="@drawable/ic_td_addplayer"
+            app:layout_constraintWidth_percent="0.6"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtScore"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:background="@drawable/button_gradient"
+            android:fontFamily="@font/rubik"
+            android:text="@string/scoreboard"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10ssp"
+            android:textStyle="bold"
+            android:drawablePadding="@dimen/_8sdp"
+            android:paddingVertical="0dp"
+            android:minHeight="@dimen/_35sdp"
+            android:paddingStart="@dimen/_16sdp"
+            android:paddingEnd="@dimen/_16sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_10sdp"
+
+            android:gravity="center_vertical|center"
+
+            app:drawableStartCompat="@drawable/ic_td_scoreboard"
+            app:layout_constraintWidth_percent="0.6"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtAddPlayers" />
+
+
+        <!-- Category Title -->
+        <TextView
+            android:id="@+id/tvcategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:fontFamily="@font/rubik_medium"
+            android:text="@string/s"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtScore" />
+
+        <!-- Categories RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerviewCategories"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvcategory"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

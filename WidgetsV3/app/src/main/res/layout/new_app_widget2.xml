@@ -1,0 +1,55 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root_layout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/_10sdp"
+    android:orientation="vertical"
+    android:background="@drawable/widget_card_background"
+    android:gravity="center">
+
+        <ImageView
+            android:id="@+id/ivWidget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/hear"
+            android:scaleType="fitCenter"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/heart" />
+
+        <TextView
+            android:id="@+id/tvLastRecord"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/rubik"
+            android:text="@string/last_record"
+            android:padding="@dimen/_3sdp"
+            android:layout_marginStart="@dimen/_2sdp"
+            android:textColor="@color/gray"
+            android:textSize="@dimen/_11ssp" />
+
+        <Button
+            android:id="@+id/addRecordLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/measure_now"
+            app:backgroundTint="@null"
+            android:text="@string/measure_now"
+            android:textAllCaps="false"
+            android:minHeight="@dimen/_5sdp"
+            android:padding="@dimen/_7sdp"
+            android:textColor="@color/btn_text_color"
+            android:textSize="@dimen/_11ssp"
+            android:textStyle="bold"
+            android:fontFamily="@font/rubik" />
+</LinearLayout>
+
+
+
+
+
+
+
+
+

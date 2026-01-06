@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:padding="0dp">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/llStarsTop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_130sdp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginHorizontal="@dimen/_40sdp"
+        android:elevation="8dp"
+        android:translationY="-40dp"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/rate_us_anim" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_45sdp"
+        android:background="@drawable/rate_us_bg"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:padding="@dimen/_16sdp">
+
+        <TextView
+            android:id="@+id/tvRateUs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/rubik_medium"
+            android:text="Rate Us"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_29ssp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvRateDesc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:fontFamily="@font/rubik"
+            android:gravity="center"
+            android:text="Ready to rise among legends? Leave your review!"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_17ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvRateUs" />
+
+        <LinearLayout
+            android:id="@+id/llRatingStars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="@dimen/_12sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvRateDesc">
+
+            <ImageView
+                android:id="@+id/star1"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:clickable="true"
+                android:contentDescription="@string/star_1"
+                android:focusable="true"
+                android:padding="@dimen/_4sdp"
+                android:src="@drawable/empty_star" />
+
+            <ImageView
+                android:id="@+id/star2"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:clickable="true"
+                android:contentDescription="@string/star_2"
+                android:focusable="true"
+                android:padding="@dimen/_4sdp"
+                android:src="@drawable/empty_star" />
+
+            <ImageView
+                android:id="@+id/star3"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:clickable="true"
+                android:contentDescription="@string/star_3"
+                android:focusable="true"
+                android:padding="@dimen/_4sdp"
+                android:src="@drawable/empty_star" />
+
+            <ImageView
+                android:id="@+id/star4"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:clickable="true"
+                android:contentDescription="@string/star_4"
+                android:focusable="true"
+                android:padding="@dimen/_4sdp"
+                android:src="@drawable/empty_star" />
+
+            <ImageView
+                android:id="@+id/star5"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:clickable="true"
+                android:contentDescription="@string/star_5"
+                android:focusable="true"
+                android:padding="@dimen/_4sdp"
+                android:src="@drawable/empty_star" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnRate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/button_gradient"
+            android:text="@string/rate_us"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_16ssp"
+            android:textStyle="bold"
+            app:backgroundTint="@null"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/llRatingStars"
+            app:layout_constraintWidth_percent="0.5" />
+
+        <TextView
+            android:id="@+id/tvNotNow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:text="@string/not_now"
+            android:textColor="#8A8A8A"
+            android:textSize="@dimen/_16ssp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnRate" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

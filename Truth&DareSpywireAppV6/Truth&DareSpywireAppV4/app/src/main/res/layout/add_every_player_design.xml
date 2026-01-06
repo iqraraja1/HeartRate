@@ -1,0 +1,180 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_20sdp"
+    app:cardCornerRadius="@dimen/_20sdp"
+    app:cardElevation="8dp"
+
+    android:backgroundTint="@android:color/white">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_16sdp"
+        android:paddingBottom="@dimen/_20sdp"
+        >
+
+        <TextView
+            android:id="@+id/addPlayer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_player"
+            android:fontFamily="@font/rubik"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/_14sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <LinearLayout
+            android:id="@+id/MaleLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginVertical="@dimen/_10sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/addPlayer">
+
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/male_layout1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:strokeWidth="0dp"
+                app:strokeColor="@android:color/transparent"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/lightBlue">
+
+                <LinearLayout
+                    android:id="@+id/male_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp">
+                    <!-- Male Image -->
+                    <ImageView
+                        android:id="@+id/maleImage"
+                        android:layout_width="@dimen/_60sdp"
+                        android:layout_height="@dimen/_60sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_5sdp"
+                        android:contentDescription="@string/male_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/male_icon"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/addPlayer" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/male"
+                        android:fontFamily="@font/rubik"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_22sdp"
+
+                        />
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/female_layout1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_weight="1"
+                app:strokeWidth="0dp"
+                app:strokeColor="@android:color/transparent"
+                android:backgroundTint="@color/lightPink"
+
+                >
+
+                <LinearLayout
+                    android:id="@+id/female_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp">
+
+                    <ImageView
+                        android:id="@+id/FemaleImage"
+                        android:layout_width="@dimen/_60sdp"
+                        android:layout_height="@dimen/_60sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:layout_marginStart="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_5sdp"
+                        android:contentDescription="@string/female_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/female_icon"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/addPlayer" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/female"
+                        android:fontFamily="@font/rubik"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_22sdp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/editPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:padding="@dimen/_10sdp"
+            android:background="@drawable/button_block"
+            android:backgroundTint="@color/gray"
+            android:hint="@string/your_name"
+            android:fontFamily="@font/rubik"
+            android:textSize="@dimen/_16sdp"
+            android:inputType="textPersonName"
+            android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/MaleLayout"/>
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_30sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:layout_marginBottom="@dimen/_24sdp"
+            android:background="@drawable/button_gradient"
+            android:textAlignment="center"
+            android:padding="@dimen/_5sdp"
+            android:fontFamily="@font/rubik_medium"
+            android:text="@string/done"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_18ssp"
+            app:backgroundTint="@null"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/editPlayerName" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</com.google.android.material.card.MaterialCardView>
+
+

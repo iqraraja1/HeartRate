@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="@dimen/_8sdp"
+    android:fitsSystemWindows="true"
+    android:background="@android:color/transparent">
+
+<!--    android:background="@android:color/transparent">-->
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvCardTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik_medium"
+        android:text="@string/hard"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_40ssp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivDevil"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivDevil"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/devil_image"
+        android:scaleType="fitCenter"
+        android:src="@drawable/devil"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCategoryDescription"
+        app:layout_constraintDimensionRatio="2:2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.234"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvCardTitle"
+        app:layout_constraintVertical_bias="0.525"
+        app:layout_constraintWidth_percent="0.2" />
+
+    <TextView
+        android:id="@+id/tvCategoryDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:lineSpacingMultiplier="1.1"
+        android:padding="@dimen/_1sdp"
+        android:text="@string/fun_and_lighthearted_questions_or_dares_n_that_bring_family_members_closer_while_n_ensuring_safe_and_wholesome_enjoyment"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/tvCardTitle"
+        app:layout_constraintStart_toStartOf="@+id/tvCardTitle"
+        app:layout_constraintTop_toBottomOf="@+id/tvCardTitle"
+        app:layout_constraintVertical_bias="0.1"
+        app:layout_constraintWidth_percent="0.5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

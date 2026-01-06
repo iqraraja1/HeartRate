@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "message": "Truths, Dares, and Chaos are waiting 😈"
+  },
+  {
+    "id": 2,
+    "message": "Who’s the unlucky hero of the day? Find out now! "
+  },
+  {
+    "id": 3,
+    "message": "Let’s spin some trouble 👀"
+  },
+  {
+    "id": 4,
+    "message": "The bottle misses your gang 🥲"
+  },
+  {
+    "id": 5,
+    "message": "Free food for everyone… except today’s victim 🍔"
+  },
+  {
+    "id": 6,
+    "message": "Ready to make new memories?"
+  },
+  {
+    "id": 7,
+    "message": "Today’s victim = today’s sponsor. Tap to expose them!"
+  },
+  {
+    "id": 8,
+    "message": "Remember when {player_name} had to {dare_text}? Time for round 2"
+  },
+  {
+    "id": 9,
+    "message": "The bottle hates someone today… let’s see who!"
+  },
+  {
+    "id": 10,
+    "message": "Last time {player_name} lost the dare \uD83D\uDE1C Who’s next?"
+  },
+
+  {
+    "id": 11,
+    "message": "Everyone still laughs about when {player_name} had to {dare_text} \uD83D\uDE02 "
+  },
+  {
+    "id": 12,
+    "message": "Friendship level dropping… tap to see who’s doomed today \uD83D\uDE05 "
+  },
+  {
+    "id": 13,
+    "message": "{player_name} thought the dares were easy last time… prove him wrong \uD83D\uDE08 "
+  },
+  {
+    "id": 14,
+    "message": "Still can’t forget when {player_name} confessed {truth_text} \uD83E\uDD2B "
+  }
+]

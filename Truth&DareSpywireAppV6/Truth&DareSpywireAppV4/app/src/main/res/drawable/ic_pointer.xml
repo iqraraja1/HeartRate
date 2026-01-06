@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="20">
+    <!-- Upar wali chhoti triangle -->
+    <path
+        android:fillColor="#D50972"
+        android:pathData="M12,0 L22,20 L2,20 Z" />
+</vector>

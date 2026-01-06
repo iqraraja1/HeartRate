@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="148dp"
+    android:viewportWidth="240"
+    android:viewportHeight="148">
+<!--  //mouth-->
+  <path
+      android:pathData="M117,148C67.72,148.24 58.4,109.82 63.07,108.18C66.74,105.78 82.21,128.19 117,127.31C151.78,128.18 167.26,105.78 170.93,108.18C175.6,109.82 166.27,148.24 117,148Z"
+      android:fillColor="#00784B"/>
+<!--  left eye-->
+  <path
+      android:pathData="M50.01,28.11C77.66,28.11 100,-11.68 100,3.5C100,18.69 77.63,57 50.01,57C22.39,57 0,18.74 0,3.48C0,-11.78 22.39,28.11 50.01,28.11Z"
+      android:fillColor="#00784B"/>
+<!--  right eye-->
+  <path
+      android:pathData="M189.99,28.07C217.63,28.07 240,-11.72 240,3.47C240,18.66 217.61,57 189.99,57C162.37,57 140,18.72 140,3.47C140,-11.77 162.37,28.07 189.99,28.07L189.99,28.07Z"
+      android:fillColor="#00784B"/>
+</vector>

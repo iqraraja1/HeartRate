@@ -1,0 +1,58 @@
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:name="vector"
+            android:width="240dp"
+            android:height="148dp"
+            android:viewportWidth="240"
+            android:viewportHeight="150">
+            <path
+                android:name="path"
+                android:pathData="M 117 148 C 67.72 148.24 58.4 109.82 63.07 108.18 C 66.74 105.78 82.21 128.19 117 127.31 C 151.78 128.18 167.26 105.78 170.93 108.18 C 175.6 109.82 166.27 148.24 117 148 Z"
+                android:fillColor="#004D71"/>
+            <path
+                android:name="path_1"
+                android:pathData="M 50.01 28.11 C 77.66 28.11 100 -11.68 100 3.5 C 100 18.69 77.63 57 50.01 57 C 22.39 57 0 18.74 0 3.48 C 0 -11.78 22.39 28.11 50.01 28.11 Z"
+                android:fillColor="#004D71"/>
+            <path
+                android:name="path_2"
+                android:pathData="M 189.99 28.07 C 217.63 28.07 240 -11.72 240 3.47 C 240 18.66 217.61 57 189.99 57 C 162.37 57 140 18.72 140 3.47 C 140 -11.77 162.37 28.07 189.99 28.07 L 189.99 28.07 Z"
+                android:fillColor="#004D71"/>
+        </vector>
+    </aapt:attr>
+    <target android:name="path">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 117 148 C 67.72 148.24 58.4 109.82 63.07 108.18 C 66.74 105.78 82.21 128.19 117 127.31 C 151.78 128.18 167.26 105.78 170.93 108.18 C 175.6 109.82 166.27 148.24 117 148 Z"
+                android:valueTo="M 120 150 C 70.72 150.24 61.4 111.82 66.07 110.18 C 69.74 107.78 85.21 130.19 120 129.31 C 154.78 130.18 170.26 107.78 173.93 110.18 C 178.6 111.82 169.27 150.24 120 150 Z"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+    <target android:name="path_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 50.01 28.11 C 77.66 28.11 100 -11.68 100 3.5 C 100 18.69 77.63 57 50.01 57 C 22.39 57 0 18.74 0 3.48 C 0 -11.78 22.39 28.11 50.01 28.11 Z"
+                android:valueTo="M 45 90 C 69.85 90 90 69.85 90 45 C 90 20.15 69.85 0 45 0 C 20.15 0 0 20.15 0 45 C 0 69.85 20.15 90 45 90 Z"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+    <target android:name="path_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 189.99 57 C 217.61 57 240 18.66 240 3.47 C 240 -11.72 217.63 28.07 189.99 28.07 C 189.99 28.07 189.99 28.07 189.99 28.07 C 189.99 28.07 189.99 28.07 189.99 28.07 C 162.37 28.07 140 -11.77 140 3.47 C 140 18.72 162.37 57 189.99 57"
+                android:valueTo="M 195 90 C 219.85 90 240 69.85 240 45 C 240 20.15 219.85 0 195 0 C 170.15 0 150 20.15 150 45 C 150 69.85 170.15 90 195 90 C 195 90 195 90 195 90 C 195 90 195 90 195 90"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+</animated-vector>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootCategoryLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hard_category"
+    tools:context=".ui.fragments.CategoryFragment">
+
+    <View
+        android:id="@+id/gradientOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible" />
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white" />
+
+    <TextView
+        android:id="@+id/tvCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:text="@string/category"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_20ssp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/btnBack" />
+
+    <!--    <ImageView-->
+    <!--        android:id="@+id/ivcCrown"-->
+    <!--        android:layout_width="@dimen/_30sdp"-->
+    <!--        android:layout_height="@dimen/_30sdp"-->
+    <!--        android:contentDescription="@string/crown_icon"-->
+    <!--        android:scaleType="centerInside"-->
+    <!--        android:layout_marginEnd="@dimen/_10sdp"-->
+    <!--        android:src="@drawable/crown"-->
+    <!--        app:layout_constraintBottom_toBottomOf="@+id/tvCategory"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="@+id/tvCategory" />-->
+
+    <ImageView
+        android:id="@+id/ivtruth"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:layout_marginEnd="-10dp"
+        android:contentDescription="@string/truth_icon"
+        android:rotation="315"
+        android:scaleType="centerInside"
+        android:src="@drawable/truth_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivdare"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="-15dp"
+        android:contentDescription="@string/dare"
+        android:rotation="23"
+        android:scaleType="centerInside"
+        android:src="@drawable/dare_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivtruth" />
+
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/categoryLayoutViewPager"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@+id/ivcubic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvCategory"
+        app:layout_constraintWidth_percent="1.0" />
+
+    <ImageView
+        android:id="@+id/ivpause"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:clickable="true"
+        android:contentDescription="@string/cubic_image"
+        android:elevation="7dp"
+        android:focusable="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/pause_button"
+        app:layout_constraintBottom_toBottomOf="@+id/ivcubic"
+        app:layout_constraintEnd_toEndOf="@id/ivcubic"
+        app:layout_constraintStart_toStartOf="@id/ivcubic"
+        app:layout_constraintTop_toTopOf="@id/ivcubic" />
+
+    <ImageView
+        android:id="@+id/ivcubic"
+        android:layout_width="@dimen/_80sdp"
+        android:layout_height="@dimen/_80sdp"
+        android:layout_marginBottom="@dimen/_70sdp"
+        android:contentDescription="@string/cubic_image"
+        android:elevation="4dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/cubeicc"
+        app:layout_constraintBottom_toTopOf="@+id/ivBottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gradientOverlay" />
+
+    <ImageView
+        android:id="@+id/ivBottom"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/bottom_categories"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="H,3:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="1" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/firstTimeOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000"
+        android:elevation="20dp"
+        android:visibility="gone"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="false"
+        app:lottie_rawRes="@raw/swipe_anim" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

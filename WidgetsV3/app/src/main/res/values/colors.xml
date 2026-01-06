@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_color">#212121</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="btn_text_color">#FFFFFFFF</color>
+    <color name="bg_activity">#F5F5F5</color>
+
+    <color name="light_blue_50">#FFE1F5FE</color>
+    <color name="light_blue_200">#FF81D4FA</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+
+
+    <color name="sad_active">#9C531E</color>
+    <color name="calm_active">#00784B</color>
+    <color name="happy_active">#004D71</color>
+    <color name="angry_active">#910000</color>
+    <color name="anxious_active">#720000</color>
+
+    <color name="inactive_text">#FFFFFF</color> <!-- white 50% -->
+
+</resources>

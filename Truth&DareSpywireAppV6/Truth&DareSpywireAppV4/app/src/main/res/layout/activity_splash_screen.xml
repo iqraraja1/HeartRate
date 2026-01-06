@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/homebackground"
+    tools:context=".ui.SplashScreen">
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineTop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.1" />
+
+
+    <ImageView
+        android:id="@+id/ivplaceHolder"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintHeight_percent="0.4"
+        android:adjustViewBounds="true"
+        android:padding="@dimen/_5sdp"
+        android:visibility="visible"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toTopOf="@id/guidelineTop"
+        app:srcCompat="@drawable/wheel" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/ivshadowCircle"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintHeight_percent="0.4"
+        app:layout_constraintTop_toTopOf="@id/guidelineTop"
+        app:lottie_autoPlay="false"
+        android:visibility="invisible"
+        app:lottie_loop="true"
+        app:lottie_imageAssetsFolder="images_wheel_anim"
+        app:lottie_rawRes="@raw/splash_wheel_anim"
+        />
+
+
+    <ImageView
+        android:id="@+id/ivBottle"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/bottle3"
+        android:scaleType="centerInside"
+        android:padding="@dimen/_13sdp"
+        android:elevation="@dimen/_4sdp"
+        android:focusable="false"
+        android:clickable="false"
+        app:layout_constraintWidth_percent="0.15"
+        app:layout_constraintHeight_percent="0.3"
+        app:layout_constraintBottom_toBottomOf="@+id/ivplaceHolder"
+        app:layout_constraintEnd_toEndOf="@+id/ivplaceHolder"
+        app:layout_constraintStart_toStartOf="@+id/ivplaceHolder"
+        app:layout_constraintTop_toTopOf="@+id/ivplaceHolder" />
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineTop1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.54" />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/ivLogo"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/truth_dare_logo"-->
+<!--        android:padding="@dimen/_15sdp"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/ivshadowCircle"-->
+<!--        app:layout_constraintStart_toStartOf="@+id/ivshadowCircle"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/guidelineTop1" />-->
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/ivLogo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.13"
+        app:layout_constraintEnd_toEndOf="@+id/ivshadowCircle"
+        app:layout_constraintStart_toStartOf="@+id/ivshadowCircle"
+        app:layout_constraintTop_toBottomOf="@+id/guidelineTop1"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_speed="0.8"
+        app:lottie_rawRes="@raw/truth_dare_anim"
+        />
+
+    <TextView
+        android:id="@+id/tvClassicHeadUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:gravity="center"
+        android:text="@string/spin_the_bottle_face_the_truth_n_take_the_dare"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_17sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivLogo" />
+
+    <ImageView
+        android:id="@+id/btnLetsStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_46sdp"
+        android:src="@drawable/btn_start"
+        android:contentDescription="@string/let_s_start"
+        android:elevation="@dimen/_10sdp"
+        app:layout_constraintTop_toBottomOf="@id/tvClassicHeadUp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.7" />
+
+    <!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:fontFamily="@font/rubik"-->
+<!--        android:text="Play With Friend"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textSize="@dimen/_17sdp"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/tvClassicHeadUp" />-->
+
+    <ImageView
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_130sdp"
+        android:layout_marginStart="-37dp"
+        android:layout_marginBottom="-30dp"
+        android:padding="@dimen/_10sdp"
+        android:src="@drawable/truth_emoji"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_130sdp"
+        android:layout_marginBottom="-30dp"
+        android:layout_marginEnd="-30dp"
+        android:padding="@dimen/_10sdp"
+        android:src="@drawable/dare_emoji"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Path with diagonal cut -->
+<!--    <path-->
+<!--        android:fillColor="@android:color/transparent"-->
+<!--        android:pathData="M0,20 Q0,0 20,0 H180 Q200,0 200,20 V160 Q200,180 180,180 L40,160 Q0,150 0,180 Z"-->
+<!--        android:strokeWidth="0" />-->
+
+<!--    &lt;!&ndash; Gradient Overlay &ndash;&gt;-->
+<!--    <path-->
+<!--        android:fillColor="@android:color/holo_blue_light"-->
+<!--        android:pathData="M0,20 Q0,0 20,0 H180 Q200,0 200,20 V180 H0 Z">-->
+<!--        <aapt:attr name="android:fillColor">-->
+<!--            <gradient-->
+<!--                android:startColor="#2196F3"-->
+<!--                android:endColor="#00E5FF"-->
+<!--                android:angle="270" />-->
+<!--        </aapt:attr>-->
+<!--    </path>-->
+</vector>

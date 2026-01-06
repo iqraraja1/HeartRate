@@ -1,0 +1,63 @@
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:name="vector"
+            android:width="250dp"
+            android:height="153dp"
+            android:viewportWidth="254"
+            android:viewportHeight="153">
+            <group
+                android:name="shiftGroup"
+                android:translateX="8"
+                >
+            <path
+                android:name="path"
+                android:pathData="M 201.15 138.1 C 203.44 143.26 201.45 149.56 196.3 151.76 C 192.51 153.2 188.33 153.25 184.51 151.9 C 174.93 148.9 165.46 145.38 155.71 143.2 C 126.87 136.8 98.57 139.44 70.93 149.79 C 67.71 151 64.45 152.4 61.09 152.85 C 51.01 154.19 45.33 146.33 49.24 136.91 C 61.06 108.56 99.21 93.93 124.14 94 C 151.69 94.08 187.13 106.45 201.15 138.1 Z"
+                android:fillColor="#00784B"/>
+            <path
+                android:name="path_1"
+                android:pathData="M 217.52 6.84 L 161.14 27.36 C 150.76 31.14 145.41 42.62 149.19 53 C 152.97 63.38 164.45 68.73 174.82 64.95 L 231.21 44.43 C 241.59 40.65 246.94 29.17 243.16 18.8 C 239.38 8.42 227.9 3.06 217.52 6.84 Z"
+                android:fillColor="#00784B"/>
+            <path
+                android:name="path_2"
+                android:pathData="M 88.86 27.36 L 32.47 6.84 C 22.09 3.06 10.62 8.41 6.84 18.79 C 3.06 29.17 8.41 40.65 18.79 44.43 L 75.17 64.95 C 85.55 68.73 97.03 63.38 100.81 53 C 104.59 42.62 99.23 31.14 88.86 27.36 Z"
+                android:fillColor="#00784B"/>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="path">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 70.93 149.79 C 67.71 151 64.45 152.4 61.09 152.85 C 51.01 154.19 45.33 146.33 49.24 136.91 C 61.06 108.56 99.21 93.93 124.14 94 C 151.69 94.08 187.13 106.45 201.15 138.1 C 201.15 138.1 201.15 138.1 201.15 138.1 C 203.44 143.26 201.45 149.56 196.3 151.76 C 192.51 153.2 188.33 153.25 184.51 151.9 C 174.93 148.9 165.46 145.38 155.71 143.2 C 126.87 136.8 98.57 139.44 70.93 149.79"
+                android:valueTo="M 117 148 C 92.36 148.12 77.71 138.575 69.804 128.795 C 61.898 119.015 60.735 109 63.07 108.18 C 66.74 105.78 82.21 128.19 117 127.31 C 134.39 127.745 146.955 122.362 155.631 117.171 C 164.308 111.98 169.095 106.98 170.93 108.18 C 172.487 108.727 172.488 113.36 169.973 119.286 C 167.457 125.212 162.426 132.43 153.917 138.147 C 145.409 143.864 133.423 148.08 117 148 C 117 148 117 148 117 148"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+    <target android:name="path_1">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 217.52 6.84 C 227.9 3.06 239.38 8.42 243.16 18.8 C 246.94 29.17 241.59 40.65 231.21 44.43 C 212.413 51.27 193.617 58.11 174.82 64.95 C 169.635 66.84 164.173 66.448 159.534 64.285 C 154.895 62.123 151.08 58.19 149.19 53 C 145.41 42.62 150.76 31.14 161.14 27.36 L 217.52 6.84 L 217.52 6.84"
+                android:valueTo="M 189.99 28.07 C 217.63 28.07 240 -11.72 240 3.47 C 240 11.065 234.403 24.448 225.352 35.931 C 216.303 47.415 203.8 57 189.99 57 C 176.18 57 163.683 47.43 154.637 35.954 C 145.593 24.477 140 11.095 140 3.47 C 140 -11.77 162.37 28.07 189.99 28.07 L 189.99 28.07 L 189.99 28.07"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+    <target android:name="path_2">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:propertyName="pathData"
+                android:duration="1000"
+                android:valueFrom="M 88.86 27.36 C 88.86 27.36 88.86 27.36 88.86 27.36 C 99.23 31.14 104.59 42.62 100.81 53 C 97.03 63.38 85.55 68.73 75.17 64.95 C 56.377 58.11 37.583 51.27 18.79 44.43 C 8.41 40.65 3.06 29.17 6.84 18.79 C 10.62 8.41 22.09 3.06 32.47 6.84 L 88.86 27.36"
+                android:valueTo="M 50.01 28.11 C 77.66 28.11 100 -11.68 100 3.5 C 100 11.095 94.407 24.47 85.362 35.946 C 76.317 47.422 63.82 57 50.01 57 C 36.2 57 23.698 47.435 14.648 35.962 C 5.598 24.49 0 11.11 0 3.48 C 0 -11.78 22.39 28.11 50.01 28.11 L 50.01 28.11"
+                android:valueType="pathType"
+                android:interpolator="@android:anim/decelerate_interpolator"/>
+        </aapt:attr>
+    </target>
+</animated-vector>

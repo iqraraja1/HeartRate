@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/homebackground"
+    tools:context=".ui.fragments.SpinVictimFragment">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/bgAnim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.3"
+        android:scaleX="1.9"
+        android:scaleY="1.9"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:lottie_autoPlay="true"
+        app:lottie_imageAssetsFolder="background_spin_images"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/spin_wheel_bg"
+        app:lottie_speed="0.8" />
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:contentDescription="@string/back"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white" />
+
+
+    <TextView
+        android:id="@+id/tvSpinWheel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:text="@string/today_s_victims"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_20ssp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/btnBack" />
+
+
+    <TextView
+        android:id="@+id/tvSpinWheelDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rubik"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.1"
+        android:text="@string/let_fate_decide_who_s_taking_the_n_responsibility_today"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_18ssp"
+        app:layout_constraintBottom_toTopOf="@+id/wheelContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSpinWheel" />
+
+    <ImageView
+        android:id="@+id/ivtruth"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_35sdp"
+        android:layout_marginEnd="-10dp"
+        android:contentDescription="@string/truth_icon"
+        android:rotation="315"
+        android:scaleType="centerInside"
+        android:src="@drawable/truth_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivdare"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="-15dp"
+        android:contentDescription="@string/dare"
+        android:rotation="23"
+        android:scaleType="centerInside"
+        android:src="@drawable/dare_emoji"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivtruth" />
+
+    <FrameLayout
+        android:id="@+id/wheelContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintVertical_bias="0.5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.8">
+
+        <com.truthdare.spinthebottle.ui.WheelView
+            android:id="@+id/wheelViewVictim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/_4sdp"
+            android:clickable="false"
+            android:elevation="1dp"
+            android:focusable="false" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="false"
+            android:contentDescription="@string/wheel"
+            android:focusable="false"
+            android:src="@drawable/ic_td_spinwheel_bg" />
+
+
+        <FrameLayout
+            android:id="@+id/lightsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/_2sdp"
+            android:clipChildren="false"
+            android:clipToPadding="false" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/_12sdp"
+            android:clickable="false"
+            android:contentDescription="@string/wheel"
+            android:elevation="2dp"
+            android:focusable="false"
+            android:src="@drawable/ic_td_wheel_shadow" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/_17sdp"
+            android:clickable="false"
+            android:contentDescription="@string/wheel"
+            android:elevation="3dp"
+            android:focusable="false"
+            android:src="@drawable/white_circle" />
+
+
+        <ImageView
+            android:id="@+id/imgBottle"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_130sdp"
+            android:layout_gravity="center"
+            android:clickable="false"
+            android:contentDescription="@string/bottle"
+            android:duplicateParentState="false"
+            android:elevation="25dp"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:importantForAccessibility="yes"
+            android:src="@drawable/bottle_spin_wheel" />
+
+
+    </FrameLayout>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnspinWheel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/spin_wheel_button"
+        android:fontFamily="@font/rubik_medium"
+        android:text="@string/spin"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_16sdp"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/wheelContainer" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

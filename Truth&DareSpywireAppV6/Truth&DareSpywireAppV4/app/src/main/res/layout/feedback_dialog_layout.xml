@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_20sdp"
+    app:cardCornerRadius="@dimen/_16sdp"
+    app:cardElevation="@dimen/_8sdp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/_8sdp"
+        android:background="@drawable/button_block">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/we_d_love_your_feedback"
+            android:textSize="@dimen/_18ssp"
+            android:textStyle="bold"
+            android:fontFamily="@font/rubik"
+            android:textColor="@color/black"
+            android:layout_marginBottom="@dimen/_8sdp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/help_us_improve_tell_us_what_went_wrong"
+            android:textSize="@dimen/_13ssp"
+            android:fontFamily="@font/rubik"
+            android:textColor="@color/black"
+            android:layout_marginBottom="@dimen/_10sdp"/>
+
+        <EditText
+            android:id="@+id/etFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_80sdp"
+            android:gravity="top|start"
+            android:hint="@string/your_feedback_here"
+            android:fontFamily="@font/rubik"
+            android:padding="@dimen/_10sdp"
+            android:background="@drawable/gray"
+            android:textColor="@color/black"
+            android:textColorHint="@color/gray"
+            android:layout_marginBottom="@dimen/_16sdp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/btnCancelFeedback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cancel"
+                android:textSize="@dimen/_14ssp"
+                android:fontFamily="@font/rubik"
+                android:textColor="@color/black"
+                android:padding="@dimen/_8sdp"
+                android:layout_marginEnd="@dimen/_12sdp"/>
+
+            <Button
+                android:id="@+id/btnSubmitFeedback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/submit"
+                app:backgroundTint="@null"
+                android:textSize="@dimen/_12ssp"
+                android:paddingVertical="0dp"
+                android:minHeight="@dimen/_32sdp"
+                android:fontFamily="@font/rubik"
+                android:textColor="@color/white"
+                android:background="@drawable/button_gradient"
+                android:paddingHorizontal="@dimen/_20sdp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+

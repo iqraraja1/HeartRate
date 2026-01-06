@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="@dimen/_30sdp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <!-- Custom Morphing Face View -->
+    <!--    <com.example.widgets.helpers.CustomMorphingFaceView-->
+    <!--        android:id="@+id/customFaceView"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:clipChildren="true"-->
+    <!--        android:clipToPadding="true"-->
+    <!--        app:layout_constraintHeight_percent="0.6"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        app:layout_constraintBottom_toTopOf="@id/tvTitleMood" />-->
+    <!--    -->
+
+    <ImageView
+        android:id="@+id/customFaceView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:clipChildren="true"
+        android:clipToPadding="true"
+        android:padding="@dimen/_30sdp"
+        android:src="@drawable/avd_sad_to_calm"
+        android:translationX="0dp"
+        app:layout_constraintBottom_toTopOf="@id/tvTitleMood"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitleMood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_60ssp"
+        android:fontFamily="@font/rubik_semibold"
+        android:text="@string/sad"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_35sdp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/customFaceView"
+        app:layout_constraintStart_toStartOf="@+id/customFaceView"
+        app:layout_constraintTop_toBottomOf="@+id/customFaceView" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <path android:name="bg"
+        android:pathData="M0,0 L240,0 L240,240 L0,240 Z"
+        android:fillColor="#FFD7A0" />
+
+    <path android:name="left_eye"
+        android:pathData="M40,90 C65,90 85,70 85,45 C85,20 65,0 40,0 C15,0 0,20 0,45 C0,70 15,90 40,90 Z"
+        android:fillColor="#9C531E" />
+
+    <path android:name="right_eye"
+        android:pathData="M200,90 C225,90 240,70 240,45 C240,20 225,0 200,0 C175,0 160,20 160,45 C160,70 175,90 200,90 Z"
+        android:fillColor="#9C531E" />
+
+    <path android:name="mouth"
+        android:pathData="M70,140 Q120,180 170,140"
+        android:strokeWidth="18"
+        android:strokeColor="#9C531E"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+</vector>

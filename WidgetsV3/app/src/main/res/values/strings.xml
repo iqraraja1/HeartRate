@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Widgets</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">This is an app widget description</string>
+    <string name="dont_forgot_to_check_it_for_your_health_and_wellness">Dont Forgot to check it for your Health and wellness</string>
+    <string name="pulse_measure">Pulse Measure</string>
+    <string name="hear">Heart</string>
+    <string name="_56"></string>
+    <string name="stress_ring">Stress Ring</string>
+    <string name="stress">Stress</string>
+    <string name="_96"></string>
+    <string name="tension">Tension</string>
+    <string name="energy_ring">Energy Ring</string>
+    <string name="energy">Energy</string>
+    <string name="last_record">Last Record:</string>
+    <string name="measure_pulse_now">Measure Pulse Now</string>
+    <string name="tension_ring">Tension Ring</string>
+    <string name="measure_now">Measure Now</string>
+    <string name="enter_bp_rate">Enter BP Rate</string>
+    <string name="add">Add</string>
+    <string name="back_button">back Button</string>
+    <string name="widget">Widget</string>
+    <string name="widget_2x2">Widget 2x2</string>
+    <string name="apply">Apply</string>
+    <string name="widget_2x4">Widget 2x4</string>
+    <string name="widget_3x4">Widget 3x4</string>
+    <string name="how_to_add_widget">How to Add Widget:</string>
+    <string name="done">Done</string>
+    <string name="your_device_s_android_version_doesn_t_support_adding_widgets_directly_from_the_app">Your device’s Android version doesn’t support adding widgets directly from the app.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="mood_tracker">Mood Tracker</string>
+    <string name="sad">Sad</string>
+    <string name="calm">Calm</string>
+    <string name="happy">Happy</string>
+    <string name="save">Save</string>
+    <string name="anxious">Anxious</string>
+    <string name="angry">Angry</string>
+    <string name="delete">Delete</string>
+
+</resources>
